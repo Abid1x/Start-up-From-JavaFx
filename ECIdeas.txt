@@ -1,0 +1,51 @@
+1:
+Problem: A problem that I have worked with in the past for various projects, is food shortage. Currently earth has the carrying capacity of about 11bn, which is a surplus. With current advancements, there is more than enough reason to start implementing the technology and resources to prevent food insecurities and hunger.
+Target Customer: General mass: The people that suffer from food shortages/war ridden countries. (my target numbers are reference to data online)
+Customer Need: 10
+Known People With Problem: 11
+Target Market Size: 783000000
+Competitors: Rich and potentialy western countries that often have a surplus of food/economic sectors(for profit).
+
+2:
+Problem: Suicide prevention. With algorithms, Artifical inteligence and the recent advancements of computers, we should implement systems that alert or in someway find ways to spread more access to mental health needs. One of the ways is to potentialy remove negative posts/information that may effect various groups of people, all without privacy invasion ofcourse.
+Target Customer: general mass: The people that suffer from mental health issues and depression/addictions.(my numbers are target reference to data online in target field)
+Customer Need: 10
+Known People With Problem: 2
+Target Market Size: 13200000
+Competitors: social media companys potentialy (assuming that their is a chance that people will start holding them accountable for their algorithms that promote based on users activity)
+
+3:
+Problem: A problem that I face, which also applies to students and the general mass, is the ability to properly manage finance/money. Although banks and certain softwares/apps may aid in financing, a large populous still don't undersatnd/too lazy to start learning how to finance. Especially considering the large groups of people that are from less developed countries who alread struggle with finances.
+Target Customer: General mass: poor people, less educated people and often those that are from elss developed countries. (my target numbers are reference to data online)
+Customer Need: 7
+Known People With Problem: 6
+Target Market Size: 8000000000
+Competitors: banks and other softwares/apps that advertise to customers about how they help people save
+
+4:
+Problem: A problem that students face is campus navigation. When I first arrived to GT, considering the sheer scale of the campus and buildings, I had a hard time navigating throughout the campus, with current online maps systems not fully accurate in terms of display/pin pointing location (campus wise).
+Target Customer: students: specifcaly new students
+Customer Need: 6
+Known People With Problem: 8
+Target Market Size: 26839
+Competitors: google maps/apple maps or other navigating technology.
+
+5:
+Problem: Instant tutoring. Oftentimes than not, Especially when students are home/dorms, there should be a comapany or app that connects students based on their need almost immedieatly, this can be hosted by the university or a goverment. Although there are current online tutoring sites that are similar, their price to time ratio is absurd and finding tutoring in time is quite hectic.
+Target Customer: students: specifcally those sturggling academically.
+Customer Need: 5
+Known People With Problem: 20
+Target Market Size: 124000
+Competitors: Sites like wyzant or other general tutoring sites/companys.
+
+6:
+Problem: public transportation. As a commuter, I am often a little late to class, soley due to the unreliable sources of public transportion, faulty apps and their timings. With current forms of development, creating a general eas to use app that tracks public transportion should'nt prove to be hectic.
+Target Customer: General mass: commuters, workers and people without cars
+Customer Need: 8
+Known People With Problem: 15
+Target Market Size: 140000000
+Competitors: public transportation apps and comapanys.
+
+
+
+
